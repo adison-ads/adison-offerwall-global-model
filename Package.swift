@@ -1,10 +1,10 @@
-// swift-tools-version: 5.9
+// swift-tools-version: 6.4
 // The swift-tools-version declares the minimum version of Swift required to build this package.
 
 import PackageDescription
 
-let version = "1.3.2"
-let checksum = "77c97443ea7f2dc734688d6b805d9f30763bf01f6ebf51fc646d4d15f791828b"
+let version = "1.4.0"
+let checksum = "6c7f36318dc51b277c4b920afa672192b7eb8c902bb6f1890025a9c532a46019"
 
 let package = Package(
     name: "AdisonOfferwallGlobalModel",
@@ -14,7 +14,7 @@ let package = Package(
             targets: ["AdisonOfferwallGlobalModel", "AdisonOfferwallGlobalModelTarget"]),
     ],
     dependencies: [
-        .package(url: "https://github.com/adison-ads/adison-offerwall-common", from: "1.1.4")
+        .package(url: "https://github.com/adison-ads/adison-offerwall-common", from: "1.4.0")
     ],
     targets: [
         .binaryTarget(
