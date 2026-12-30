@@ -14,7 +14,7 @@ let package = Package(
             targets: ["AdisonOfferwallGlobalModel", "AdisonOfferwallGlobalModelTarget"]),
     ],
     dependencies: [
-        .package(url: "https://github.com/adison-ads/adison-offerwall-common", from: "1.4.0")
+        .package(url: "https://github.com/adison-ads/adison-offerwall-common", from: "1.4.4")
     ],
     targets: [
         .binaryTarget(
